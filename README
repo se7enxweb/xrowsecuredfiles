@@ -22,3 +22,5 @@ Place files and directories in var/[siteaccess]/storage/secure/free and var/[sit
 Add this rule to .htacess
 
 RewriteRule ^var/([^/]+/)?storage/secure/.* - [F]
+
+**Official status:** Officially Approved for Exponential 6.

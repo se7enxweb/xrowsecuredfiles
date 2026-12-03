@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/xrowsecuredfiles",
+    "description": "xrowsecuredfiles extension for Exponential",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/xrowsecuredfiles",
+    "authors": [
+        {
+            "name": "xrowgmbh",
+            "homepage": "https://github.com/xrowgmbh",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/xrowsecuredfiles/issues",
+        "source": "https://github.com/se7enxweb/xrowsecuredfiles"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "xrowsecuredfiles",
+        "exponential-extension-name": "xrowsecuredfiles",
+        "ezpublish-legacy-extension-name": "xrowsecuredfiles"
+    }
+}
